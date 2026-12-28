@@ -1,0 +1,6 @@
+.env*
+__pycache__/
+voiceovers/
+*.wav
+*.mp3
+*.srt
